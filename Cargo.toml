@@ -65,7 +65,7 @@ chrono = { version = "0.4", default-features = false, features = ["std", "serde"
 thiserror = "2"
 
 # Builder pattern
-bon = "=3.8.2"
+bon = "=3.9.1"
 
 # Utilities
 uuid = { version = "1", features = ["v4"] }
